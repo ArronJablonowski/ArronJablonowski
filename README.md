@@ -29,12 +29,13 @@ These scripts automate the build process for target environments, saving time of
 
 ### 🛠️ Dedicated Tooling 
 These repositories are for specialized functions.
-*   **[HEIC to JPEG](https://github.com/ArronJablonowski/heic_to_jpg/blob/main/README.md)** A simple script to convert HEIC files (Apple's raw photo format) to JPEGs. 
+*   **[Disk Atlas](https://github.com/ArronJablonowski/DiskAtlas):** A native mac app to see what is taking up space on your hard drive. 
+*   **[HEIC to JPEG](https://github.com/ArronJablonowski/heic_to_jpg/blob/main/README.md):** A simple script to convert HEIC files (Apple's raw photo format) to JPEGs. 
 *   **[Nmap Automation](https://github.com/ArronJablonowski/Nmap_Automation):** A collection of scripts to automate common Nmap scanning tasks for systematic network discovery.
 
 ### 🔎 Cheat Sheets
 These repositories are for reference guides.
-*   **[KQL_Microsoft_Sentinel](https://github.com/ArronJablonowski/KQL_Microsoft_Sentinel)** A curated Obsidian and portable HTML reference that maps Microsoft Sentinel KQL hunting queries to the MITRE ATT&CK Enterprise framework.
+*   **[KQL_Microsoft_Sentinel](https://github.com/ArronJablonowski/KQL_Microsoft_Sentinel):** A curated Obsidian and portable HTML reference that maps Microsoft Sentinel KQL hunting queries to the MITRE ATT&CK Enterprise framework.
 *   **[CQL_Mapped_to_Mitre](https://github.com/ArronJablonowski/CQL_Mapped_to_Mitre):** A curated Obsidian and portable HTML reference that maps CrowdStrike Falcon SIEM / LogScale CQL hunting queries to the MITRE ATT&CK Enterprise framework. 
 *   **[Splunk SPL_Mapped_to_Mitre](https://github.com/ArronJablonowski/Splunk_SPL):** A curated Obsidian and portable HTML reference that maps Splunk SPL hunting queries to the MITRE ATT&CK Enterprise framework.
 *   **[KQL_OQL_Mapped_to_Mitre](https://github.com/ArronJablonowski/KQL_OQL_Mapped_to_Mitre):** A curated Obsidian and portable HTML reference that maps Elastic KQL and Security Onion OQL hunting queries to the MITRE ATT&CK Enterprise framework. 
